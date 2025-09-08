@@ -21,7 +21,7 @@ pip install --upgrade pip
 
 # Install PyTorch with CUDA 12.8 support (will fall back to CPU on macOS)
 echo "Installing PyTorch with CUDA 12.8 support..."
-pip install torch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu121
+pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
 
 # Install other requirements
 echo "Installing other requirements..."
